@@ -1,12 +1,12 @@
 #[derive(Debug)]
 pub struct Product {
-    name: String,
-    price: f32,
-    quantity: i32,
+    pub name: String,
+    pub price: f32,
+    pub quantity: u32,
 }
 
 impl Product {
-    pub fn new(name: String, price: f32, quantity: i32) -> Self {
+    pub fn new(name: String, price: f32, quantity: u32) -> Self {
         Product {
             name,
             price,
